@@ -1,0 +1,295 @@
+/* ===== Avvalgi kodlaringiz ===== */
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Mulish", sans-serif;
+}
+.container{
+    width: 100%;
+    max-width: 1920px;
+    margin: auto;
+}
+.header{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(225, 225, 225, 1);
+}
+.header--logo{
+    margin-left: 32px;
+}
+.header--title{
+    margin-left: 8px;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: 0.5%;
+    color: rgba(17, 20, 45, 1);
+}
+.header--right{
+    margin-left: 990px;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+}
+.header--right--logo{
+    margin-left: 16px;
+}
+.header--right--title{
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 120%;
+    letter-spacing: 0.5%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 16px;
+}
+.header--right--subtitle{
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 120%;
+    letter-spacing: 0.8%;
+    color: rgba(154, 154, 176, 1);
+}
+
+.main--hero{
+    width: 100%;
+    height: 1205px;
+    display: flex;
+}
+.sidebar{
+    width: 112px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid rgba(225, 225, 225, 1);
+}
+.sidebar--button{
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    margin-left: 30px;
+}
+ion-icon{
+    font-size: 23px;
+    color: black;
+}
+.sidebar--button.active{
+    background-color: rgba(85, 65, 215, 1);
+}
+
+.sidebar--button.active ion-icon{
+    color: white;
+}
+.first{
+    margin-top: 40px;
+}
+.settings{
+    margin-top: 37px;
+}
+
+.sidebar--button.active {
+    background-color: rgba(85, 65, 215, 1);
+    color: white;
+}
+
+.main--hero--right--part{
+    width: 1250px;
+    height: 100%;
+    border: 1px solid #000;
+    background-color: rgb(240, 240, 240);
+    display: flex;        
+    gap: 20px;            
+    padding: 20px;       
+}
+
+.main--hero--right--part--productsFetch{
+    flex: 1;             
+    background-color: white;
+    border-radius: 8px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.current-order{
+    width: 360px;        
+    background: #f8f8f8;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.search--container{
+    display: flex;
+    align-items: center;
+}
+.search--container--input{
+    text-indent: 35px;
+    width: 800px;
+    height: 40px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background-color: rgba(247, 247, 252, 1);
+}
+.search--container--search{
+    margin-right: -30px;
+    margin-left: 0px;
+    width: 20px;
+    height: 20px;
+    color: rgba(154, 154, 176, 1);
+}
+.tabs{
+    display: flex;
+    list-style: none;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    border-bottom: 5px solid rgba(219, 215, 244, 1)
+}
+.tab{
+    margin: 0px 60px;
+}
+.fetch--products{
+    width: 100%;
+    height: 100%;
+}
+
+.product-row {
+    display: flex;      
+    flex-wrap: wrap;     
+    gap: 40px;          
+    margin-top: 30px;
+    padding: 10px 0;
+}
+
+.card {
+    width: 200px;      
+    display: flex;
+    flex-direction: column;
+}
+
+.img-box {
+    background: #F0F0F0;
+    border-radius: 12px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.price {
+    color: #52D194;
+    font-weight: bold;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 8px;
+}
+.products-list .product {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    padding: 8px 0;
+}
+.product-left .img-box {
+    width: 40px;
+    height: 40px;
+    background: #ddd;
+    border-radius: 6px;
+}
+.product-right {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-left: 12px;
+}
+.product-count {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.product-count button {
+    width: 24px;
+    height: 24px;
+    border: none;
+    background: #552fd7;
+    color: white;
+    border-radius: 4px;
+}
+.promo {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 8px;
+    border-radius: 6px;
+    color: rgba(85, 65, 215, 1);
+    border: 2px solid rgba(85, 65, 215, 1);
+    justify-content: space-between;
+    gap: 8px;
+}
+.down{
+    color: rgba(85, 65, 215, 1);
+}
+.summary div {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+}
+.summary .total {
+    font-weight: bold;
+    border-top: 1px solid #ccc;
+    padding-top: 8px;
+}
+.payment .buttons {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+.payment .buttons button {
+    flex: 1;
+    padding: 8px 0;
+    border: 1px solid #552fd7;
+    background: #fff;
+    color: #552fd7;
+    border-radius: 6px;
+}
+.payment .buttons button.active {
+    background: #552fd7;
+    color: white;
+}
+.pay-now {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    background: #552fd7;
+    color: white;
+    border-radius: 6px;
+}
+.clear-all{
+    color: rgba(240, 68, 97, 1);
+    margin-top: -10px;
+    margin-left: -100px;
+}

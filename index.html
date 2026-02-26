@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+
+
+        <div class="header">
+            <img src="images/Logo Placeholder.png" alt="" class="header--logo">
+            <h2 class="header--title">Dazzie</h2>
+            <div class="header--right">
+                <ion-icon name="notifications-outline"></ion-icon>
+                <img class="header--right--logo" src="images/Container.png" alt="">
+                <h3 class="header--right--title">Sumanto <span class="header--right--subtitle">Cashier</span></h3>
+            </div>
+        </div>
+
+        <div class="main--hero">
+            <div class="sidebar">
+
+                <a class="sidebar--button first" href="index.html"><ion-icon name="grid-outline"></ion-icon></a>
+                <a class="sidebar--button" href="analys.html"><ion-icon name="stats-chart-outline"></ion-icon></a>
+                <a class="sidebar--button" href="user.html"><ion-icon name="people-circle-outline"></ion-icon></a>
+                <a class="sidebar--button" href="#"><ion-icon name="card-outline"></ion-icon></a>
+                <a class="sidebar--button" href="#"><ion-icon name="receipt-outline"></ion-icon></a>
+                <a href="#" class="sidebar--button" ><ion-icon name="person-circle-outline"></ion-icon></a>
+                <a href="#" class="sidebar--button" ><ion-icon name="settings-outline"></ion-icon></a>
+            </div>
+
+
+            <div class="main--hero--right--part">
+                <div class="main--hero--right--part--productsFetch">
+                    <div class="search--container">
+                        <ion-icon class="search--container--search" name="search-outline"></ion-icon>
+                        <input class="search--container--input" type="text" placeholder="Search Here...">
+                    </div>
+
+
+                    <ul class="tabs">
+                        <li class="tab firstone">All</li>
+                        <li class="tab">Food</li>
+                        <li class="tab">Drinks</li>
+                        <li class="tab">Snack</li>
+                        <li class="tab">Packages</li>
+                    </ul>
+
+                    
+                    <div class="fetch--products">
+                    </div>
+                </div>
+
+                <div class="current-order">
+                    <div class="order-header">
+                        <span>Current Order</span>
+                        <span class="clear-all">Clear All <ion-icon name="refresh-outline"></ion-icon></span>
+                    </div>
+                
+                    <div class="products-list">
+                    <div class="product">
+                        <div class="product-left"><div class="img-box"></div></div>
+                        <div class="product-right">
+                          <span>Soba - Buckwheat Noodles</span>
+                          <span class="price">$22</span>
+                        </div>
+                        <div class="product-count">
+                          <button>-</button>
+                          <span>1</span>
+                          <button>+</button>
+                        </div>
+                      </div>
+                  
+                      <div class="product">
+                        <div class="product-left"><div class="img-box"></div></div>
+                        <div class="product-right">
+                          <span>Unagi - Grilled Eel</span>
+                          <span class="price">$22</span>
+                        </div>
+                        <div class="product-count">
+                          <button>-</button>
+                          <span>1</span>
+                          <button>+</button>
+                        </div>
+                      </div>
+                  
+                      <div class="product">
+                        <div class="product-left"><div class="img-box"></div></div>
+                        <div class="product-right">
+                          <span>Yakitori - Grilled Chicken</span>
+                          <span class="price">$22</span>
+                        </div>
+                        <div class="product-count">
+                          <button>-</button>
+                          <span>1</span>
+                          <button>+</button>
+                        </div>
+                      </div>
+                    </div>
+                  
+                    <div class="promo">
+                      <span>20% Off Entire Order</span>
+                      <ion-icon class="down" name="chevron-down-outline"></ion-icon>
+                    </div>
+                  
+                    <div class="summary">
+                      <div><span>Sub Total</span><span>$88</span></div>
+                      <div><span>Tax Total</span><span>$4</span></div>
+                      <div><span>Discount</span><span>-20%</span></div>
+                      <div class="total"><span>Total</span><span>$32</span></div>
+                    </div>
+                  
+                    <div class="payment">
+                      <div class="buttons">
+                        <button class="active">Cash</button>
+                        <button>Card</button>
+                        <button>E-Wallet</button>
+                      </div>
+                      <button class="pay-now">Pay Now</button>
+                    </div>
+                  </div>
+            </div>
+
+        </div>
+
+        
+    </div>
+
+    <script src="js/index.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
